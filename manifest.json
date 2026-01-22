@@ -1,0 +1,10 @@
+{
+  "id": "eng2kor",
+  "name": "Eng2Kor",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "영어로 잘못 입력한 텍스트를 한글로 변환합니다 (Convert mistyped English to Korean)",
+  "author": "",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

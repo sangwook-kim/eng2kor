@@ -1,0 +1,30 @@
+{
+  "name": "eng2kor",
+  "version": "1.0.0",
+  "description": "영어로 잘못 입력한 텍스트를 한글로 변환하는 Obsidian 플러그인",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "korean",
+    "inko",
+    "keyboard",
+    "convert"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.0",
+    "obsidian": "latest",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "inko": "^1.1.1"
+  }
+}
