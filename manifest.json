@@ -1,7 +1,7 @@
 {
   "id": "eng2kor",
   "name": "Eng2Kor",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minAppVersion": "1.0.0",
   "description": "Convert mistyped English to Korean and vice versa.",
   "author": "sangwook-kim",

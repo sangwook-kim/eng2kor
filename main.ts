@@ -4,39 +4,33 @@ import Inko from "inko";
 export default class Eng2KorPlugin extends Plugin {
   private inko: Inko;
 
-  async onload() {
+  onload() {
     this.inko = new Inko();
 
-    // 영어 → 한글 변환 명령
+    // English → Korean
     this.addCommand({
       id: "convert-eng-to-kor",
-      name: "선택한 텍스트를 한글로 변환 (Eng → Kor)",
+      name: "Convert selected English text to Korean",
       editorCallback: (editor: Editor, view: MarkdownView) => {
         this.convertSelection(editor, "en2ko");
       },
     });
 
-    // 한글 → 영어 변환 명령 (반대 방향도 지원)
+    // Korean → English
     this.addCommand({
       id: "convert-kor-to-eng",
-      name: "선택한 텍스트를 영어로 변환 (Kor → Eng)",
+      name: "Convert selected Korean text to English",
       editorCallback: (editor: Editor, view: MarkdownView) => {
         this.convertSelection(editor, "ko2en");
       },
     });
-
-    console.log("Eng2Kor plugin loaded");
-  }
-
-  onunload() {
-    console.log("Eng2Kor plugin unloaded");
   }
 
   private convertSelection(editor: Editor, direction: "en2ko" | "ko2en") {
     const selection = editor.getSelection();
 
     if (!selection) {
-      new Notice("텍스트를 선택해주세요");
+      new Notice("Please select text first");
       return;
     }
 
@@ -50,7 +44,7 @@ export default class Eng2KorPlugin extends Plugin {
 
     editor.replaceSelection(converted);
 
-    const directionText = direction === "en2ko" ? "한글" : "영어";
-    new Notice(`${directionText}로 변환 완료`);
+    const directionText = direction === "en2ko" ? "Korean" : "English";
+    new Notice(`Converted to ${directionText}`);
   }
 }
