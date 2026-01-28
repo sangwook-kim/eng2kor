@@ -10,7 +10,7 @@ export default class Eng2KorPlugin extends Plugin {
     // English → Korean
     this.addCommand({
       id: "convert-eng-to-kor",
-      name: "Convert selected English text to Korean",
+      name: "선택한 영어 텍스트를 한글로 변환",
       editorCallback: (editor: Editor, view: MarkdownView) => {
         this.convertSelection(editor, "en2ko");
       },
@@ -19,7 +19,7 @@ export default class Eng2KorPlugin extends Plugin {
     // Korean → English
     this.addCommand({
       id: "convert-kor-to-eng",
-      name: "Convert selected Korean text to English",
+      name: "선택한 한글 텍스트를 영어로 변환",
       editorCallback: (editor: Editor, view: MarkdownView) => {
         this.convertSelection(editor, "ko2en");
       },
